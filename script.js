@@ -1,17 +1,4 @@
-// const heartCounter = document.getElementById("heart-count")
 
-// const heartBtn = document.querySelectorAll(".heart-icon")
-
-// let count = 0;
-
-// heartBtn.forEach(btn => {
-//     btn.addEventListener("click", () => {
-//         count++;
-//         heartCounter.textContent = count
-//     })
-// })
-
-/*heart icon click event*/
 let count = 0;
 
 const countElement = document.getElementById("heart-count");
@@ -39,62 +26,7 @@ copyBtn.forEach((btn) => {
     alert("Phone number copied to clipboard: " + phoneNumber);
   });
 });
-// let coins = 100;
 
-// const coinBtn = document.querySelector("header button:nth-child(2)");
-// const callButtons = document.querySelectorAll(".call-container button.bg-green-500");
-// const historyList = document.getElementById("call-history-list");
-// const clearBtn = document.getElementById("clear-history");
-
-// // coin text update
-// function updateCoins() {
-//   coinBtn.innerText = coins + " 🪙";
-// }
-
-// // call button click
-// callButtons.forEach(btn => {
-//   btn.addEventListener("click", () => {
-//     const container = btn.closest(".call-container");
-
-//     const serviceName = container.querySelector("h1").innerText;
-//     const phoneNumber = container.querySelector(".phone-number").innerText;
-
-//     if (coins < 20) {
-//       alert("Not enough coins!");
-//       return;
-//     }
-
-//     const confirmCall = confirm(
-//       `Calling ${serviceName}\nNumber: ${phoneNumber}\n\n20 coins will be deducted.`
-//     );
-
-//     if (!confirmCall) return;
-
-//     // deduct coin
-//     coins -= 20;
-//     updateCoins();
-
-//     // time
-//     const time = new Date().toLocaleTimeString();
-
-//     // add to history
-//     const historyItem = document.createElement("div");
-//     historyItem.className = "bg-white p-3 rounded-lg text-sm";
-
-//     historyItem.innerHTML = `
-//       <p class="font-semibold">${serviceName}</p>
-//       <p class="text-gray-600">${phoneNumber}</p>
-//       <p class="text-gray-400 text-xs">${time}</p>
-//     `;
-
-//     historyList.prepend(historyItem);
-//   });
-// });
-
-// // clear history
-// clearBtn.addEventListener("click", () => {
-//   historyList.innerHTML = "";
-// });
 
 let coins = 100;
 const coinButton = document.querySelector("header button:nth-child(2)");
