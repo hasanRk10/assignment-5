@@ -20,16 +20,19 @@ const copyBtn = document.querySelectorAll(".copy-btn");
 copyBtn.forEach((btn) => {
   btn.addEventListener("click", () => {
     console.log("copy button clicked");
+    const container = btn.closest(".call-container");
     const phoneNumber =
-      btn.parentElement.querySelector(".phone-number").innerText;
+      container.querySelector(".phone-number").innerText;
     navigator.clipboard.writeText(phoneNumber);
     alert("Phone number copied to clipboard: " + phoneNumber);
   });
 });
 
 
+
 let coins = 100;
-const coinButton = document.querySelector("header button:nth-child(2)");
+// const coinButton = document.querySelector("header button:nth-child(2)");
+const coinButton = document.getElementById("coin-btn");
 const callButtons = document.querySelectorAll(
   ".call-container button.bg-green-500",
 );
